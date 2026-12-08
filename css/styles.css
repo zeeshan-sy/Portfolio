@@ -17,13 +17,13 @@
     /* Use blue-indigo gradient for project cards */
 
     /* These values are meant to let the images stay their full size regardless of screen size, their dimesnions will be adjeusted accordingly */
-    --project-img-width: 100%;
-    --project-img-ratio: 16 / 9;
+    --app-img-width: 100%;
+    --app-img-ratio: 16 / 9;
 }
 
 
 
-
+/* .g-base This is the global selector. it works site-wide setting the fundamental style rules and design for the whole website */
 .g-base{
     /* This ruleset allow for a dark to light blue grdaient, though its treated like an image in the background, its repetition is set to off. the minimum height it covers is a 100% of the viewport's height (100vh). dark to light start at a 60 degree angle to the top right */
     
@@ -68,7 +68,7 @@
     }
 
 }
-
+/* Global navigation selector. follows style rules so that the nav bar is consistent throughout the website  */
 .g-nav {
     /* adding padding to nav also naturally increases your header size to accommodate. All parents increase in size for their children */
     padding: 20px;
@@ -92,10 +92,12 @@
         li{
            padding: 1rem; 
            a{
-               text-decoration: none;
+                text-decoration: none;
+                width: 100%;
+                height: 100%;
            }
         }
-
+        /* Instead of a:hover, li:hover does a better job of highlighting the hover area */
         li:hover{
             color: var(--off-white);
             background-color: var(--indigo-light);
@@ -103,9 +105,18 @@
             a{
                 color: var(--off-white);
             }
+            
+            i{
+                color: var(--off-white);
+            }
         }
+        /* sets the tone of color when the list item is clicked */
         li:active{
             background-color: var(--indigo-dark);
+        }
+
+        i{
+            color: var(--indigo-light);
         }
     }
 }
@@ -113,4 +124,38 @@
 li.current{
     background-color: var(--indigo-light);
     border-radius: 1000px;
+    i{
+        color: var(--off-white);
+    }
+}
+
+.g-apps{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 2rem;
+
+
+    article{
+        /* border-color: yellow; */
+        /* border-style: double; */
+        padding: 1.5rem;
+    } 
+
+    img{
+
+        /* Note to self: */
+        /* aspect-ratio fixes the image proportion */
+        /* object-fit adjust how the image fits in that proportion and weather it needs to be cropped */
+        /* the width is told the image will take 100% of the available space. this is why percents are used. this is for responsive design so the container will decide the image width not the other way around */
+
+        width: var(--app-img-width);
+        /* depending on 'x' width grow height by 'y' number of units */
+        aspect-ratio: var(--app-img-ratio);
+        /* cover means crop where needed, just fill the space properly. */
+        object-fit: cover;
+    }
+
+    i{
+        color: var(--gold);
+    }
 }
