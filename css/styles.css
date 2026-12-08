@@ -1,10 +1,33 @@
-nav ul{
+/* All colours across the site*/
+:root {
+    --navy: #10264C;
+    --blue: #397AC0;
+    --off-white: #FDFDFD;
+    --gold: #FACC15;
+    --white: #FFFFFF;
+    --slate: #1E293B;
+    --light-blue: #DCE5EF;
 
+    --project-img-width: 100%;
+    --project-img-ratio: 16 / 9;
+}
+
+
+
+
+.g-base{
+    /* This ruleset allow for a dark to light blue grdaient, though its treated like an image in the background, its repetition is set to off. the minimum height it covers is a 100% of the viewport's height (100vh). dark to light start at a 60 degree angle to the top right */
+    /* background-color: #FDFDFC */
+    background-image: linear-gradient(60deg, var(--navy), var(--blue));
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.g-nav ul{
     display: flex;
     gap: 20px;
     list-style: none;
-
-
+    background-color: aqua;
 }
 
 li.current{
