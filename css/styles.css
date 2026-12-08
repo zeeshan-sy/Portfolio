@@ -111,6 +111,7 @@
             color: var(--off-white);
             background-color: var(--indigo-light);
             border-radius: 1000px;
+            transition-duration: 0.1s;
             a{
                 color: var(--off-white);
             }
@@ -174,28 +175,76 @@ li.current{
     i{
         color: var(--gold);
     }
-
 }
-#s-web-heading {
-    justify-items: center;
-}
-#s-other-heading {
-    justify-items: center;
-    margin-bottom: 25px;
-}
-
-#p-resume{
-    #s-connect{
-       a{
-        color:var(--gold);
-       } 
+/* ------------------------------------------------Web Samples Page */
+#p-web{
+    #s-web-heading {
+        justify-items: center;   
     }
+}
+/* ------------------------------------------------Other Samples Page */
+#p-other{
+    #s-other-heading {
+        justify-items: center;
+        margin-bottom: 25px;
+    }
+}
+/* ------------------------------------------------Resume Page */
+#p-resume{
+    margin-top: 3rem;
+    display: grid;
+    grid-template-areas:   one one one
+                           two three four
+                           five five five
+                           six  six  six;
 
+    
     #s-objective{
-        h1{
+        grid-area: one;
+        h2{
             color: var(--gold);
-
+            grid-area: one;            
         }
     }
+
+    #s-skills{
+        h2{
+            color: var(--gold);
+        }
+    }
+    #s-employed{
+        h2{
+            color: var(--gold);
+        }
+    }
+    #s-education{
+        h2{
+            color: var(--gold);
+        }
+    }
+    #s-accolades{
+        h2{
+            color: var(--gold);
+        }
+    }
+    #s-interests{
+        h2{
+            color: var(--gold);
+        }
+    }
+}
+
+#s-connect{
+    justify-items: center;
+    margin-bottom: 50px;
+   a{
+    color:var(--gold);
+   } 
+   h2{
+    font-size:xx-large;
+   }
+   p{
+    font-size: large;
+   }
 }
 
