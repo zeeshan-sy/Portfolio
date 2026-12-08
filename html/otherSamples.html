@@ -6,18 +6,57 @@
         <link rel="stylesheet" href="../css/styles.css">
         <title>Other Applications</title>
     </head>
-    <body>
+    <body class="g-base" id="p-other">
         
         <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="resume.html">Resume</a></li>
+                    <li><a href="webAppSamples.html">Web Applications</a></li>
+                    <li class="current">Other Applications</li>
+                </ul>
+            </nav>
+        </header>
+        
+        <main>
+            <section id="s-other">
             <h1> My Other Applications </h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="resume.html">Resume</a></li>
-                <li><a href="webAppSamples.html">Web Applications</a></li>
-                <li class="current">Other Applications</a></li>
-            </ul>
-        </nav>
-    </header>
+            <p> This page showcases my experiences with backend technologies like Python, Java, MySQl and Docker. Have a peruse through these as well.</p>
+            <article>
+
+                <h2>Banking Machine Application</h2>
+
+                <img src="../images/other-banking-app.png" alt="banking-sim-java-application">
+                <p>
+                    <strong>Description:</strong> A Java-based desktop banking application featuring an interactive graphical user interface that allows users to create and manage multiple bank accounts, perform deposits and withdrawals, and review detailed transaction histories. The application supports different savings account types, input validation, dynamic interface updates, and visual feedback for successful and unsuccessful operations. Version 2.0 improves upon the original implementation with enhanced functionality, stability, and usability.
+                </p>
+
+                <p><strong>Tech Stack:</strong> Java</p>
+            </article>
+
+            <article>
+            <h2>Forensic Data Analyzer</h2>
+
+            <img src="../images/other-digital-forensics.png" alt="">
+            <p>
+                <strong>Description:</strong> A Python-based financial forensics application designed to analyze transaction records across multiple CSV datasets, identify unauthorized transactions associated with a hacker's user ID, calculate the total amount stolen, and generate a structured investigative report..
+            </p>
+            
+            <p><strong>Tech Stack:</strong> Python</p>
+            </article>
+
+            <article>
+
+                <h2>Movie Rental Database System</h2>
+
+                <p>
+                    <strong>Description:</strong> A relational database system designed to manage movie inventories, customer information, rental transactions, and payments through interconnected tables and structured SQL queries.
+                </p>
+
+                <p><strong>Tech Stack:</strong> Docker | MySQL</p>
+            </article>
+        </section>
+    </main>
     </body>
 </html>
