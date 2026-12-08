@@ -5,7 +5,8 @@
 :root {
     --font-primary: 'Inter', sans-serif;
     --indigo-dark: #202A60;
-    --indigo-light: #414B91;    
+    --indigo-light: #414B91;
+    --magenta: #863F85;    
     --navy: #10264C;
     --blue: #397AC0;
     --off-white: #FDFDFD;
@@ -29,7 +30,9 @@
     
     /* background-color: #FDFDFC */
     /* site body colour */
-    background-image: linear-gradient(50deg, var(--navy)30%, var(--blue)90%);
+    /* Example of hardstop gradient */
+    /* background-image: linear-gradient(50deg, var(--navy)30%, var(--blue)30%, var(--indigo-light)10%); */
+    background-image: linear-gradient(50deg, var(--navy)30%, var(--indigo-light)90%);
     background-repeat: no-repeat;
     /* background-attachment lets the gradient remain static while you scroll and doesn't stretch to fit the page */
     background-attachment: fixed;
@@ -62,12 +65,17 @@
         line-height: 1.6;
     }
 
+    a{
+
+    }
+
     header{
         display: flex;
         justify-content: center;
     }
 
 }
+/* ------------------------------------------------------------- Navigation  */
 /* Global navigation selector. follows style rules so that the nav bar is consistent throughout the website  */
 .g-nav {
     /* adding padding to nav also naturally increases your header size to accommodate. All parents increase in size for their children */
@@ -95,6 +103,7 @@
                 text-decoration: none;
                 width: 100%;
                 height: 100%;
+                
            }
         }
         /* Instead of a:hover, li:hover does a better job of highlighting the hover area */
@@ -110,17 +119,17 @@
                 color: var(--off-white);
             }
         }
-        /* sets the tone of color when the list item is clicked */
+        /* sets the tone of color when the list item is clicked + held */
         li:active{
             background-color: var(--indigo-dark);
         }
 
+        /* nav-icon coloring */
         i{
             color: var(--indigo-light);
         }
     }
 }
-
 li.current{
     background-color: var(--indigo-light);
     border-radius: 1000px;
@@ -128,34 +137,65 @@ li.current{
         color: var(--off-white);
     }
 }
-
+/* ----------------------------------------------------------------- Application cards */
 .g-apps{
+
+    /* background-image: linear-gradient(50deg, var(--indigo-dark), var(--magenta));
+    border-radius: 1000px; */
+
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     gap: 2rem;
 
-
     article{
+        background-image: linear-gradient(50deg, var(--indigo-dark), var(--magenta));
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        border-radius: 40px;
         /* border-color: yellow; */
         /* border-style: double; */
         padding: 1.5rem;
     } 
-
     img{
 
+        border-radius: 15px;
+        
         /* Note to self: */
         /* aspect-ratio fixes the image proportion */
         /* object-fit adjust how the image fits in that proportion and weather it needs to be cropped */
         /* the width is told the image will take 100% of the available space. this is why percents are used. this is for responsive design so the container will decide the image width not the other way around */
-
+        
         width: var(--app-img-width);
         /* depending on 'x' width grow height by 'y' number of units */
         aspect-ratio: var(--app-img-ratio);
         /* cover means crop where needed, just fill the space properly. */
         object-fit: cover;
     }
-
     i{
         color: var(--gold);
     }
+
 }
+#s-web-heading {
+    justify-items: center;
+}
+#s-other-heading {
+    justify-items: center;
+    margin-bottom: 25px;
+}
+
+#p-resume{
+    #s-connect{
+       a{
+        color:var(--gold);
+       } 
+    }
+
+    #s-objective{
+        h1{
+            color: var(--gold);
+
+        }
+    }
+}
+
